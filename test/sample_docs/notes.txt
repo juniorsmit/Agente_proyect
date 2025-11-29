@@ -1,0 +1,2 @@
+Este es un archivo de notas de prueba.
+Contiene texto simple para validar el extractor TXT.

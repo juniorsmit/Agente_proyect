@@ -1,0 +1,11 @@
+# Entorno virtual
+.venv_deepseek/
+.venv/
+
+# Archivos generados
+outputs/
+__pycache__/
+*.pyc
+
+# Configuración local
+.env
